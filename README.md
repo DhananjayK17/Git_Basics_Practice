@@ -11,3 +11,5 @@ Lesson 4: Git Workflow
 Lesson 5: Creating First Repository
 Lesson 7: Git Log
 Lesson 7: Git Diff
+Lesson 8: Git Branching
+Lesson 9: Git Merge
