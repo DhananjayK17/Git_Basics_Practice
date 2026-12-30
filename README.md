@@ -9,3 +9,5 @@ Lesson 2: Introduction to GitHub
 Lesson 3: Git Installation
 Lesson 4: Git Workflow
 Lesson 5: Creating First Repository
+Lesson 7: Git Log
+Lesson 7: Git Diff
